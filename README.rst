@@ -108,6 +108,6 @@ Note
 
 Patch antenna design, 3D simulation, and Gerber file facility also published as Web-Live application.
 
-- `Patch antenna util - Web Live Application <https://bhanuchander210.github.io/patch-antenna-util/>`_
-- `Patch antenna util - GitHub <https://github.com/Bhanuchander210/patch-antenna-util>`_
-- `Blog post <https://bhanuchander210.github.io/Design-A-Rectangular-Patch-Antenna-Using-Python/>`_
+- `Patch antenna util - Web Live Application <https://bhachauk.github.io/patch-antenna-util/>`_
+- `Patch antenna util - GitHub <https://github.com/bhachauk/patch-antenna-util>`_
+- `Blog post <https://bhachauk.github.io/Design-A-Rectangular-Patch-Antenna-Using-Python/>`_

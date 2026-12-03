@@ -1,6 +1,6 @@
 __name__ = 'patch_antenna'
-__version__ = '0.1.0'
-__owner__ = 'bhanuchander210'
+__version__ = '0.1.1'
+__owner__ = 'bhachauk'
 
 from .designer import design
 from .designer import design_result
